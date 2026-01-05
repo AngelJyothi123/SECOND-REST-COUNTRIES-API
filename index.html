@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST Countries Viewer</title>
+    
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>  
+    <div class="top-bar">
+    <h1>Explore the World</h1>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search by name, code, or capital...">
+        <select id="filter-criteria">
+            <option value="name">Name</option>
+            <option value="code">Code (CCA2/CCA3)</option>
+            <option value="capital">Capital</option>
+            <option value="region">Continent/Region</option>
+        </select>
+        <button onclick="fetchCountries()">Search</button>
+    </div>
+
+    <div id="country-list" class="country-list">
+        <p class="loading">Loading country data...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
